@@ -80,7 +80,7 @@ The density field only needs to represent a coarse density representation of the
 :width: 600
 ```
 
-```{button-link} https://github.com/terravision-project/terravision/blob/main/terravision/models/nerfacto.py
+```{button-link} https://github.com/Pradeep-Kumar-30/Terravision/blob/main/terravision/models/nerfacto.py
 :color: primary
 :outline:
 See the code!

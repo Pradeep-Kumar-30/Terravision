@@ -2,7 +2,7 @@
 
 TerraVision aims to offer researchers a codebase that they can utilize to extend and develop novel methods. Our vision is for users to establish a distinct repository that imports terravision and overrides pipeline components to cater to specific functionality requirements of the new approach. If any of the new features require modifications to the core terravision repository and can be generally useful, we encourage you to submit a PR to enable others to benefit from it.
 
-You can use the [terravision-method-template](https://github.com/terravision-project/terravision-method-template) repository as a minimal guide to register your new methods. Examples are often the best way to learn, take a look at the [LERF](https://github.com/kerrj/lerf) repository for a good example of how to extend and use terravision in your projects.
+You can use the [terravision-method-template](https://github.com/nerfstudio-project/nerfstudio-method-template) repository as a minimal guide to register your new methods. Examples are often the best way to learn, take a look at the [LERF](https://github.com/kerrj/lerf) repository for a good example of how to extend and use terravision in your projects.
 
 ## File Structure
 
@@ -149,6 +149,6 @@ After registering your method you should be able to run the method with,
 tv-train my-method --data DATA_DIR
 ```
 
-## Adding to the _nerf.studio_ documentation
+## Adding to the TerraVision documentation
 
 We invite researchers to contribute their own methods to our online documentation. You can find more information on how to do this {ref}`here<own_method_docs>`.

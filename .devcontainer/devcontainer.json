@@ -1,5 +1,5 @@
 {
-    "name": "NerfStudio Dev Container",
+    "name": "TerraVision Dev Container",
     "dockerComposeFile": "docker-compose.yml",
     "service": "terravision",
     "workspaceFolder": "/workspace",

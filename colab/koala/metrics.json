@@ -1,0 +1,6 @@
+{
+  "step": 1999,
+  "checkpoint": "outputs/koala/nerfacto/2026-12-16_105722/terravision_models/step-000001999.ckpt",
+  "psnr_db": 29.208815651121352,
+  "views": 24
+}

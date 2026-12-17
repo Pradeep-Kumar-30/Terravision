@@ -1,4 +1,5 @@
-# Copyright 2022 The TerraVision Team. All rights reserved.
+# Copyright 2022 The Nerfstudio Team. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -400,7 +401,7 @@ class FullImageDatamanager(DataManager, Generic[TDataset]):
 
         data = self.cached_train[image_idx]
         # We're going to copy to make sure we don't mutate the cached dictionary.
-        # This can cause a memory leak: https://github.com/terravision-project/terravision/issues/3335
+        # This can cause a memory leak: https://github.com/nerfstudio-project/nerfstudio/issues/3335
         data = data.copy()
         data["image"] = data["image"].to(self.device)
 

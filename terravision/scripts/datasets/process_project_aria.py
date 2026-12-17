@@ -1,4 +1,5 @@
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -35,7 +36,7 @@ except ImportError:
 
 ARIA_CAMERA_MODEL = "FISHEYE624"
 
-# The Aria coordinate system is different than the Blender/NerfStudio coordinate system.
+# The Aria coordinate system is different than the Blender/TerraVision coordinate system.
 # Blender / TerraVision: +Z = back, +Y = up, +X = right
 # Surreal: +Z = forward, +Y = down, +X = right
 T_ARIA_TERRAVISION = SE3.from_matrix(
@@ -246,8 +247,8 @@ class ProcessProjectAria:
             for index in indices
         ]
 
-        # create the NerfStudio frames from the AriaImageFrames.
-        print("Creating NerfStudio frames...")
+        # create the TerraVision frames from the AriaImageFrames.
+        print("Creating TerraVision frames...")
         CANONICAL_RGB_VALID_RADIUS = 707.5
         CANONICAL_RGB_WIDTH = 1408
         rgb_valid_radius = CANONICAL_RGB_VALID_RADIUS * (aria_frames[0].camera.width / CANONICAL_RGB_WIDTH)

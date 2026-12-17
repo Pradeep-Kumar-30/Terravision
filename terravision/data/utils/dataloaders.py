@@ -1,4 +1,5 @@
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -95,7 +96,7 @@ def _undistort_image(
             ]
         )
         # because OpenCV expects the pixel coord to be top-left, we need to shift the principal point by 0.5
-        # see https://github.com/terravision-project/terravision/issues/3048
+        # see https://github.com/nerfstudio-project/nerfstudio/issues/3048
         K[0, 2] = K[0, 2] - 0.5
         K[1, 2] = K[1, 2] - 0.5
         if np.any(distortion_params):

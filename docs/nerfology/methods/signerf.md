@@ -90,7 +90,7 @@ If you want to learn more about the method, please read our [paper](https://arxi
 
 ## Related Work
 
-SIGNeRF was inspired by the work of [Instruct-NeRF2NeRF](https://instruct-nerf2nerf.github.io/) which is also available in the [Nerfology](https://docs.nerf.studio/nerfology/methods/in2n.html) documentation.
+SIGNeRF was inspired by the work of [Instruct-NeRF2NeRF](https://instruct-nerf2nerf.github.io/) which is also available in the [Nerfology](https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/nerfology/methods/in2n.md) documentation.
 
 ## Authors
 

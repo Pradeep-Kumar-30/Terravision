@@ -4,7 +4,7 @@ We provide a command line interface for training your own NeRFs (no coding neces
 
 ## Commands
 
-Here are the popular commands that we offer. If you've cloned the repo, you can also look at the [pyproject.toml file](https://github.com/terravision-project/terravision/blob/main/pyproject.toml) at the `[project.scripts]` section for details.
+Here are the popular commands that we offer. If you've cloned the repo, you can also look at the [pyproject.toml file](https://github.com/Pradeep-Kumar-30/Terravision/blob/main/pyproject.toml) at the `[project.scripts]` section for details.
 
 | Command                              | Description                            | Filename                                      |
 | ------------------------------------ | -------------------------------------- | --------------------------------------------- |

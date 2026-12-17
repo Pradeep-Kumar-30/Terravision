@@ -1,5 +1,6 @@
 """Helpers for running script commands."""
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.

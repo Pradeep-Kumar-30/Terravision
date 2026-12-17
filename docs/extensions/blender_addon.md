@@ -16,7 +16,7 @@ This Blender add-on allows for compositing with a TerraVision render as a backgr
 
 1. The add-on requires Blender 3.0 or newer, install Blender [here](https://www.blender.org/).
 
-2. Download <a href="https://raw.githubusercontent.com/terravision-project/terravision/main/terravision/scripts/blender/terravision_blender.py" download="terravision_blender.py">Blender Add-on Script</a>
+2. Download <a href="https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/terravision/scripts/blender/terravision_blender.py" download="terravision_blender.py">Blender Add-on Script</a>
 
 3. Install and enable the add-on in Blender in `Edit → Preferences → Add-Ons`. The add-on will be visible in the Render Properties tab on the right panel.
     <center>

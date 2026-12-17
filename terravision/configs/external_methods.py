@@ -1,4 +1,5 @@
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -47,7 +48,7 @@ external_methods = []
 external_methods.append(
     ExternalMethod(
         """[bold yellow]Instruct-NeRF2NeRF[/bold yellow]
-For more information visit: https://docs.nerf.studio/nerfology/methods/in2n.html
+For more information visit: https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/nerfology/methods/in2n.md
 
 To enable Instruct-NeRF2NeRF, you must install it first by running:
   [grey]pip install git+https://github.com/ayaanzhaque/instruct-nerf2nerf[/grey]""",

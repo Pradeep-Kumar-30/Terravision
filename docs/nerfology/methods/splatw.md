@@ -8,10 +8,10 @@ This is the implementation of [Splatfacto in the Wild: A TerraVision Implementat
 </video>
 
 ## Installation
-This repository follows the terravision method [template](https://github.com/terravision-project/terravision-method-template/tree/main)
+This repository follows the terravision method [template](https://github.com/nerfstudio-project/nerfstudio-method-template/tree/main)
 
 ### 1. Install TerraVision dependencies
-Please follow the TerraVision [installation guide](https://docs.nerf.studio/quickstart/installation.html)  to create an environment and install dependencies.
+Please follow the TerraVision [installation guide](https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/quickstart/installation.md)  to create an environment and install dependencies.
 
 ### 2. Install the repository
 Run the following commands:

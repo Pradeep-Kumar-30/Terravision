@@ -18,9 +18,9 @@ sys.path.append(os.path.abspath("./_pygments"))
 
 # -- Project information -----------------------------------------------------
 
-project = "terravision"
-copyright = "2022, terravision Team"
-author = "terravision Team"
+project = "TerraVision"
+copyright = "2022, Nerfstudio contributors. TerraVision modifications 2026"
+author = "TerraVision contributors"
 
 # -- General configuration ---------------------------------------------------
 
@@ -71,8 +71,8 @@ myst_enable_extensions = ["amsmath", "colon_fence", "deflist", "dollarmath", "ht
 
 # -- Options for open graph -------------------------------------------------
 
-ogp_site_url = "http://docs.nerf.studio/"
-ogp_image = "https://assets.nerf.studio/opg.png"
+ogp_site_url = "https://pradeep-kumar-30.github.io/Terravision/"
+ogp_image = "https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/docs/_static/imgs/logo.png.webp"
 
 # -- Options for HTML output -------------------------------------------------
 
@@ -93,8 +93,8 @@ html_theme_options = {
         "color-brand-primary": "#fdd06c",
         "color-brand-content": "##fea96a",
     },
-    "light_logo": "imgs/logo.png",
-    "dark_logo": "imgs/logo-dark.png",
+    "light_logo": "imgs/logo.png.webp",
+    "dark_logo": "imgs/logo-dark.png.webp",
 }
 
 # -- Code block theme --------------------------------------------------------

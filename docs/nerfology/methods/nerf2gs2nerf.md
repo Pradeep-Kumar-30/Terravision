@@ -7,10 +7,10 @@ This is the implementation of [From NeRFs to Gaussian Splats, and Back](https://
 </video>
 
 ## Installation
-This repository follows the terravision method [template](https://github.com/terravision-project/terravision-method-template/tree/main)
+This repository follows the terravision method [template](https://github.com/nerfstudio-project/nerfstudio-method-template/tree/main)
 
 ### 0. Install TerraVision dependencies
-Please follow the TerraVision [installation guide](https://docs.nerf.studio/quickstart/installation.html)  to create an environment and install dependencies.
+Please follow the TerraVision [installation guide](https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/quickstart/installation.md)  to create an environment and install dependencies.
 
 ### 1. Install the repository
 Clone and navigate into this repository. Run the following commands:

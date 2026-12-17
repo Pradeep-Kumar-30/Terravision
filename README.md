@@ -28,6 +28,10 @@ The diagram below illustrates the general NeRF workflow: input images and camera
   <img src="docs/_static/imgs/nerf-workflow.png" alt="NeRF workflow from input camera images to a learned 3D scene and synthesized novel views" width="760">
 </p>
 
+## Project origin
+
+TerraVision is a personal adaptation of [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio), distributed under the [Apache 2.0 license](LICENSE). Changes include package and CLI naming, branding and Colab examples.
+
 ## Highlights
 
 - **NeRF and 3D Gaussian Splatting** - Train Nerfacto, vanilla NeRF, Instant-NGP, TensoRF, Splatfacto, and other included methods.

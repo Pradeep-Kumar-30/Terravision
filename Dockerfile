@@ -3,16 +3,16 @@ ARG UBUNTU_VERSION=22.04
 ARG NVIDIA_CUDA_VERSION=11.8.0
 # CUDA architectures, required by Colmap and tiny-cuda-nn. Use >= 8.0 for faster TCNN.
 ARG CUDA_ARCHITECTURES="90;89;86;80;75;70;61"
-ARG NERFSTUDIO_VERSION=""
+ARG TERRAVISION_VERSION=""
 
 # Pull source either provided or from git.
 FROM scratch as source_copy
-ONBUILD COPY . /tmp/nerfstudio
+ONBUILD COPY . /tmp/terravision
 FROM alpine/git as source_no_copy
-ARG NERFSTUDIO_VERSION
-ONBUILD RUN git clone --branch ${NERFSTUDIO_VERSION} --recursive https://github.com/nerfstudio-project/nerfstudio.git /tmp/nerfstudio
-ARG NERFSTUDIO_VERSION
-FROM source_${NERFSTUDIO_VERSION:+no_}copy as source
+ARG TERRAVISION_VERSION
+ONBUILD RUN git clone --branch ${TERRAVISION_VERSION} --recursive https://github.com/Pradeep-Kumar-30/Terravision.git /tmp/terravision
+ARG TERRAVISION_VERSION
+FROM source_${TERRAVISION_VERSION:+no_}copy as source
 
 FROM nvidia/cuda:${NVIDIA_CUDA_VERSION}-devel-ubuntu${UBUNTU_VERSION} as builder
 ARG CUDA_ARCHITECTURES
@@ -88,19 +88,19 @@ RUN pip install --no-cache-dir --upgrade pip 'setuptools<70.0.0' && \
     TCNN_CUDA_ARCHITECTURES="${CUDA_ARCHITECTURES}" pip install --no-cache-dir "git+https://github.com/NVlabs/tiny-cuda-nn.git@b3473c81396fe927293bdfd5a6be32df8769927c#subdirectory=bindings/torch" && \
     pip install --no-cache-dir pycolmap==0.6.1 pyceres==2.1 omegaconf==2.3.0
 
-# Install gsplat and nerfstudio.
+# Install gsplat and TerraVision.
 # NOTE: both are installed jointly in order to prevent docker cache with latest
 # gsplat version (we do not expliticly specify the commit hash).
 #
 # We set MAX_JOBS to reduce resource usage for GH actions:
 # - https://github.com/nerfstudio-project/gsplat/blob/db444b904976d6e01e79b736dd89a1070b0ee1d0/setup.py#L13-L23
-COPY --from=source /tmp/nerfstudio/ /tmp/nerfstudio
+COPY --from=source /tmp/terravision/ /tmp/terravision
 RUN export TORCH_CUDA_ARCH_LIST="$(echo "$CUDA_ARCHITECTURES" | tr ';' '\n' | awk '$0 > 70 {print substr($0,1,1)"."substr($0,2)}' | tr '\n' ' ' | sed 's/ $//')" && \
     export MAX_JOBS=4 && \
-    GSPLAT_VERSION="$(sed -n 's/.*gsplat==\s*\([^," '"'"']*\).*/\1/p' /tmp/nerfstudio/pyproject.toml)" && \
+    GSPLAT_VERSION="$(sed -n 's/.*gsplat==\s*\([^," '"'"']*\).*/\1/p' /tmp/terravision/pyproject.toml)" && \
     pip install --no-cache-dir git+https://github.com/nerfstudio-project/gsplat.git@v${GSPLAT_VERSION} && \
-    pip install --no-cache-dir /tmp/nerfstudio 'numpy<2.0.0' && \
-    rm -rf /tmp/nerfstudio
+    pip install --no-cache-dir /tmp/terravision 'numpy<2.0.0' && \
+    rm -rf /tmp/terravision
 
 # Fix permissions
 RUN chmod -R go=u /usr/local/lib/python3.10 && \
@@ -114,10 +114,10 @@ ARG CUDA_ARCHITECTURES
 ARG NVIDIA_CUDA_VERSION
 ARG UBUNTU_VERSION
 
-LABEL org.opencontainers.image.source = "https://github.com/nerfstudio-project/nerfstudio"
+LABEL org.opencontainers.image.source = "https://github.com/Pradeep-Kumar-30/Terravision"
 LABEL org.opencontainers.image.licenses = "Apache License 2.0"
 LABEL org.opencontainers.image.base.name="docker.io/library/nvidia/cuda:${NVIDIA_CUDA_VERSION}-devel-ubuntu${UBUNTU_VERSION}"
-LABEL org.opencontainers.image.documentation = "https://docs.nerf.studio/"
+LABEL org.opencontainers.image.documentation = "https://github.com/Pradeep-Kumar-30/Terravision/tree/main/docs"
 
 # Minimal dependencies to run COLMAP binary compiled in the builder stage.
 # Note: this reduces the size of the final image considerably, since all the
@@ -148,8 +148,8 @@ COPY --from=builder /build/glomap/ /usr/local/
 COPY --from=builder /usr/local/lib/python3.10/dist-packages/ /usr/local/lib/python3.10/dist-packages/
 COPY --from=builder /usr/local/bin/ns* /usr/local/bin/
 
-# Install nerfstudio cli auto completion
-RUN /bin/bash -c 'ns-install-cli --mode install'
+# Install TerraVision CLI auto completion
+RUN /bin/bash -c 'tv-install-cli --mode install'
 
 # Bash as default entrypoint.
 CMD /bin/bash -l

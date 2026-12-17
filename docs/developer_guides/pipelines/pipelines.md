@@ -66,7 +66,7 @@ The VanillaPipeline works for most of our methods.
 
 We also have a DynamicBatchPipeline that is used with InstantNGP to dynamically choose the number of rays to use per training and evaluation iteration.
 
-```{button-link} https://github.com/terravision-project/terravision/blob/master/terravision/pipelines/dynamic_batch.py
+```{button-link} https://github.com/Pradeep-Kumar-30/Terravision/blob/master/terravision/pipelines/dynamic_batch.py
 :color: primary
 :outline:
 See the code!

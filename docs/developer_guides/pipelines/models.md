@@ -20,7 +20,7 @@ A model, at a high level, takes in regions of space described by RayBundle objec
 
 ## Functions to Implement
 
-[The code](https://github.com/terravision-project/terravision/blob/master/terravision/models/base_model.py) is quite verbose, so here we distill the most important functions with succint descriptions.
+[The code](https://github.com/Pradeep-Kumar-30/Terravision/blob/master/terravision/models/base_model.py) is quite verbose, so here we distill the most important functions with succint descriptions.
 
 ```python
 class Model:
@@ -139,7 +139,7 @@ class NerfactoModel(Model):
 
 We invite you to take a look at the Nerfacto model and others to see how our models are formatted.
 
-```{button-link} https://github.com/terravision-project/terravision/blob/master/terravision/models/nerfacto.py
+```{button-link} https://github.com/Pradeep-Kumar-30/Terravision/blob/master/terravision/models/nerfacto.py
 :color: primary
 :outline:
 See the code!

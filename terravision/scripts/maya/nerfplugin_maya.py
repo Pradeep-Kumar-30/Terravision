@@ -1,6 +1,7 @@
 # type: ignore
 
-# Copyright 2024 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2024 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -405,7 +406,7 @@ class Window:
 
         cmds.separator(h=10)  # Below: Create a TerraVision JSON
 
-        cmds.text("Camera path for NerfStudio")
+        cmds.text("Camera path for TerraVision")
         cmds.rowLayout(
             numberOfColumns=2,
             adjustableColumn=1,
@@ -426,7 +427,7 @@ class Window:
 
         cmds.separator(h=10)  # Below: Upload JSON file and import into Maya
 
-        cmds.text("Create camera from NerfStudio JSON")
+        cmds.text("Create camera from TerraVision JSON")
         cmds.rowLayout(
             numberOfColumns=2,
             adjustableColumn=1,

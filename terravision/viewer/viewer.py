@@ -1,4 +1,5 @@
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -134,24 +135,24 @@ class Viewer:
             viser.theme.TitlebarButton(
                 text="Getting Started",
                 icon=None,
-                href="https://nerf.studio",
+                href="https://github.com/Pradeep-Kumar-30/Terravision#readme",
             ),
             viser.theme.TitlebarButton(
                 text="Github",
                 icon="GitHub",
-                href="https://github.com/terravision-project/terravision",
+                href="https://github.com/Pradeep-Kumar-30/Terravision",
             ),
             viser.theme.TitlebarButton(
                 text="Documentation",
                 icon="Description",
-                href="https://docs.nerf.studio",
+                href="https://github.com/Pradeep-Kumar-30/Terravision/tree/main/docs",
             ),
         )
         image = viser.theme.TitlebarImage(
-            image_url_light="https://docs.nerf.studio/_static/imgs/logo.png",
-            image_url_dark="https://docs.nerf.studio/_static/imgs/logo-dark.png",
-            image_alt="NerfStudio Logo",
-            href="https://docs.nerf.studio/",
+            image_url_light="https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/docs/_static/imgs/logo.png.webp",
+            image_url_dark="https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/docs/_static/imgs/logo-dark.png.webp",
+            image_alt="TerraVision Logo",
+            href="https://github.com/Pradeep-Kumar-30/Terravision/tree/main/docs",
         )
         titlebar_theme = viser.theme.TitlebarConfig(buttons=buttons, image=image)
         self.viser_server.gui.configure_theme(

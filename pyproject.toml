@@ -73,7 +73,7 @@ dependencies = [
 ]
 
 [project.urls]
-"Documentation" = "https://docs.nerf.studio"
+"Documentation" = "https://github.com/Pradeep-Kumar-30/Terravision/tree/main/docs"
 
 
 [project.optional-dependencies]

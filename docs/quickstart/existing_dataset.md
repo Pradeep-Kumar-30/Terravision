@@ -2,7 +2,7 @@
 
 TerraVision comes with built-in support for a number of datasets, which can be downloaded with the [`tv-download-data` command][cli]. Each of the built-in datasets comes ready to use with various TerraVision methods (e.g. the recommended default Nerfacto), allowing you to get started in the blink of an eye.
 
-[cli]: https://docs.nerf.studio/reference/cli/ns_download_data.html
+[cli]: https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/reference/cli/index.md
 [paper]: https://arxiv.org/pdf/2302.04264.pdf
 
 ## Example
@@ -83,7 +83,7 @@ In the tables below, each dataset was placed into a bucket based on the table's 
 [eyefultower]: https://github.com/facebookresearch/EyefulTower
 [mill19]: https://github.com/cmusatyalab/mega-nerf?tab=readme-ov-file#mill-19
 [nerfosr]: https://4dqv.mpi-inf.mpg.de/NeRF-OSR/
-[terravision]: https://github.com/terravision-project/terravision
+[terravision]: https://github.com/Pradeep-Kumar-30/Terravision
 [phototourism]: https://www.cs.ubc.ca/~kmyi/imw2020/data.html
 [record3d]: https://record3d.app/
 [sdfstudio]: https://github.com/autonomousvision/sdfstudio/blob/master/docs/sdfstudio-data.md#Existing-dataset

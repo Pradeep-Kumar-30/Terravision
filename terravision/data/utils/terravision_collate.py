@@ -1,4 +1,5 @@
-# Copyright 2022 the Regents of the University of California, TerraVision Team and contributors. All rights reserved.
+# Copyright 2022 the Regents of the University of California, Nerfstudio Team and contributors. All rights reserved.
+# Modified for TerraVision (2026).
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -145,7 +146,7 @@ def terravision_collate(batch: Any, extra_mappings: Union[Dict[type, Callable], 
                 # The sequence type may not support `__init__(iterable)` (e.g., `range`).
                 return [terravision_collate(samples, extra_mappings=extra_mappings) for samples in transposed]
 
-    # NerfStudio types supported below
+    # TerraVision types supported below
 
     elif isinstance(elem, Cameras):
         # If a camera, just concatenate along the batch dimension. In the future, this may change to stacking

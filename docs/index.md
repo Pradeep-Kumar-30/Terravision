@@ -33,19 +33,19 @@ myst:
 
 ```{eval-rst}
 :og:description: TerraVision Documentation
-:og:image: https://assets.nerf.studio/opg.png
+:og:image: https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/docs/_static/imgs/logo.png.webp
 ```
 
 <br/>
 
-```{image} _static/imgs/logo.png
+```{image} _static/imgs/logo.png.webp
 :width: 400
 :align: center
 :alt: terravision
 :class: only-light
 ```
 
-```{image} _static/imgs/logo-dark.png
+```{image} _static/imgs/logo-dark.png.webp
 :width: 400
 :align: center
 :alt: terravision
@@ -171,7 +171,7 @@ This documentation is organized into 3 parts:
 
 |                                                            |                             |
 | ---------------------------------------------------------- | --------------------------- |
-| [Github](https://github.com/terravision-project/terravision) | Official Github Repo        |
+| [Github](https://github.com/Pradeep-Kumar-30/Terravision) | Official Github Repo        |
 | [Discord](https://discord.gg/RyVk6w5WWP)                   | Join Discord Community      |
 | [Feedback Form](https://forms.gle/sqN5phJN7LfQVwnP9)       | Provide TerraVision Feedback |
 
@@ -242,8 +242,8 @@ If you use this library or find the documentation useful for your research, plea
 
 ## Contributors
 
-<a href="https://github.com/terravision-project/terravision/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=terravision-project/terravision" />
+<a href="https://github.com/Pradeep-Kumar-30/Terravision/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Pradeep-Kumar-30/Terravision" />
 </a>
 
 ## Maintainers

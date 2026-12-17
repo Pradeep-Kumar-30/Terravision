@@ -6039,7 +6039,7 @@ packages:
   - twine ; extra == 'dev'
   requires_python: '>=3.7'
 - kind: pypi
-  name: nerfstudio
+  name: terravision
   version: 1.0.3
   path: .
   sha256: 3d33ff5065d6c4e636ad74a6610fdbed41a7f7b143577db98f7c09d2d5776ee9

@@ -6,7 +6,7 @@
 
 ## Overview
 
-**[Link to the plug-in](https://github.com/terravision-project/terravision/tree/main/terravision/scripts/maya)**
+**[Link to the plug-in](https://github.com/Pradeep-Kumar-30/Terravision/tree/main/terravision/scripts/maya)**
 
 This extension allows users to combine animated scenes and VFX in Autodesk Maya with NeRF renders in Nerfacto. The extension creates a camera path JSON file that can be read by both Maya and TerraVision, then the user composites together an exported mp4 render from TerraVision and animation frames from Maya.
 
@@ -16,7 +16,7 @@ This extension allows users to combine animated scenes and VFX in Autodesk Maya 
 
 This plugin only supports perspective cameras as of now, and can support any renderer (e.g. Arnold, Redshift).
 
-This plugin is available in Blender as well. See [Blender VFX add-on](https://docs.nerf.studio/extensions/blender_addon.html)
+This plugin is available in Blender as well. See [Blender VFX add-on](https://github.com/Pradeep-Kumar-30/Terravision/blob/main/docs/extensions/blender_addon.md)
 
 ## Loading the plugin
 

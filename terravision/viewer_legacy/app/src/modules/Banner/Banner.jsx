@@ -42,7 +42,7 @@ export default function Banner() {
         variant="outlined"
         startIcon={<GitHubIcon />}
         target="_blank"
-        href="https://github.com/terravision-project/terravision"
+        href="https://github.com/Pradeep-Kumar-30/Terravision"
         size="small"
       >
         Github
@@ -52,7 +52,7 @@ export default function Banner() {
         variant="outlined"
         startIcon={<DescriptionRoundedIcon />}
         target="_blank"
-        href="https://docs.nerf.studio"
+        href="https://github.com/Pradeep-Kumar-30/Terravision/tree/main/docs"
         size="small"
       >
         Documentation
@@ -62,7 +62,7 @@ export default function Banner() {
       <div className="banner-logo">
         <img
           style={{ height: 30, margin: 'auto' }}
-          src="https://docs.nerf.studio/_images/logo-dark.png"
+          src="https://raw.githubusercontent.com/Pradeep-Kumar-30/Terravision/main/docs/_static/imgs/logo-dark.png.webp"
           alt="The favicon."
         />
       </div>

@@ -71,7 +71,7 @@ class FieldHeadNames(Enum):
     SEMANTICS = "semantics"
 ```
 
-```{button-link} https://github.com/terravision-project/terravision/blob/master/terravision/field_components/field_heads.py
+```{button-link} https://github.com/Pradeep-Kumar-30/Terravision/blob/master/terravision/field_components/field_heads.py
 :color: primary
 :outline:
 See the code!
@@ -111,7 +111,7 @@ class Frustums(TensorDataclass):
 
 Take a look at our RaySamples class for more information on the input to our Field classes.
 
-```{button-link} https://github.com/terravision-project/terravision/blob/master/terravision/fields/base_field.py
+```{button-link} https://github.com/Pradeep-Kumar-30/Terravision/blob/master/terravision/fields/base_field.py
 :color: primary
 :outline:
 See the code!

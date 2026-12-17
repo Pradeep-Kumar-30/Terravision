@@ -146,7 +146,7 @@ pip install terravision
 Optional, use this command if you want the latest development version.
 
 ```bash
-git clone https://github.com/terravision-project/terravision.git
+git clone https://github.com/Pradeep-Kumar-30/Terravision.git
 cd terravision
 pip install --upgrade pip setuptools
 pip install -e .
@@ -187,7 +187,7 @@ curl -fsSL https://pixi.sh/install.sh | bash
 ### Install Pixi Environmnent 
 After Pixi is installed, you can run
 ```bash
-git clone https://github.com/terravision-project/terravision.git
+git clone https://github.com/Pradeep-Kumar-30/Terravision.git
 cd terravision
 pixi run post-install
 pixi shell
@@ -222,10 +222,10 @@ Instead of installing and compiling prerequisites, setting up the environment an
 ### Prerequisites
 
 Docker ([get docker](https://docs.docker.com/get-docker/)) and nvidia GPU drivers ([get nvidia drivers](https://www.nvidia.de/Download/index.aspx?lang=de)), capable of working with CUDA 11.8, must be installed.
-The docker image can then either be pulled from [here](https://github.com/terravision-project/terravision/pkgs/container/terravision) (`latest` can be replaced with a fixed version, e.g., `1.1.3`)
+The docker image can then either be pulled from [here](https://github.com/Pradeep-Kumar-30/Terravision/pkgs/container/terravision) (`latest` can be replaced with a fixed version, e.g., `1.1.3`)
 
 ```bash
-docker pull ghcr.io/terravision-project/terravision:latest
+docker pull ghcr.io/pradeep-kumar-30/terravision:latest
 ```
 
 or be built from the repository using
@@ -258,7 +258,7 @@ docker run --gpus all \                                         # Give the conta
             --rm \                                              # Remove container after it is closed (recommended).
             -it \                                               # Start container in interactive mode.
             --shm-size=12gb \                                   # Increase memory assigned to container to avoid memory limitations, default is 64 MB (recommended).
-            ghcr.io/terravision-project/terravision:<tag>         # Docker image name if you pulled from GitHub.
+            ghcr.io/pradeep-kumar-30/terravision:<tag>         # Docker image name if you pulled from GitHub.
             <--- OR --->
             terravision                                          # Docker image tag if you built the image from the Dockerfile by yourself using the command from above.
 ```
@@ -269,7 +269,7 @@ Besides, the container can also directly be used by adding the terravision comma
 
 ```bash
 docker run --gpus all -u $(id -u) -v /folder/of/your/data:/workspace/ -v /home/<YOUR_USER>/.cache/:/home/user/.cache/ -p 7007:7007 --rm -it --shm-size=12gb  # Parameters.
-            ghcr.io/terravision-project/terravision:<tag> \       # Docker image name if you pulled from GitHub.
+            ghcr.io/pradeep-kumar-30/terravision:<tag> \       # Docker image name if you pulled from GitHub.
             tv-process-data video --data /workspace/video.mp4   # Smaple command of terravision.
 ```
 
