@@ -1,0 +1,12 @@
+newmtl tower_0
+Kd 1 1 1
+map_Kd tower_0.jpg
+newmtl tower_1
+Kd 1 1 1
+map_Kd tower_1.jpg
+newmtl tower_2
+Kd 1 1 1
+map_Kd tower_2.jpg
+newmtl tower_3
+Kd 1 1 1
+map_Kd tower_3.jpg

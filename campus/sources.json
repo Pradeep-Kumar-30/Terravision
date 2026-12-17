@@ -1,0 +1,92 @@
+[
+  {
+    "file": "academic-east.jpg",
+    "url": "https://ik.imagekit.io/s1vtpplq4/IMG_5223.JPG?updatedAt=1723270432634",
+    "dimensions": [
+      6000,
+      4000
+    ],
+    "sha256": "d613f2fd3fb6027cb4a7b12b9f62c3ba0b0b0dfcadbddc9babc1143d0d314d6d"
+  },
+  {
+    "file": "academic-west.jpg",
+    "url": "https://pbs.twimg.com/media/GUMhn63XgAA4dKc.jpg",
+    "dimensions": [
+      1200,
+      789
+    ],
+    "sha256": "a000edeb489779207528b535b783177c0f792edac4945a2738443f90e8fdf812"
+  },
+  {
+    "file": "tower.jpg",
+    "url": "https://pbs.twimg.com/media/GWT4dDWbQAQ97HA.jpg",
+    "dimensions": [
+      960,
+      1200
+    ],
+    "sha256": "997bfa2fecc44f9cef81f6e1b61b719319743d82f883dc9eb5146d80fc245643"
+  },
+  {
+    "file": "academic-visit.jpg",
+    "url": "https://iiitbh.ac.in/sites/default/files/styles/slider/public/2023-11/BoG%20Chairman%20at%20Academic%20Complex.jpg?itok=ox307Wv5",
+    "dimensions": [
+      800,
+      480
+    ],
+    "sha256": "7552dc230727daf41b542fefd679f1fe05a8ace09247e33772716c335d3b2789"
+  },
+  {
+    "file": "admin-visit.jpg",
+    "url": "https://iiitbh.ac.in/sites/default/files/styles/slider/public/2023-11/BoG%20Chairman%20at%20Amin%20Block.jpg?itok=s_1yn9tI",
+    "dimensions": [
+      800,
+      480
+    ],
+    "sha256": "b3030d8e2576f768066d71ad5852994983971597305f94f19c5f0e06984fa6c1"
+  },
+  {
+    "file": "boys-hostel.jpg",
+    "url": "https://www.iiitbh.ac.in/sites/default/files/styles/slider/public/2023-11/Newly%20Constructed%20Boys%20Hostel.jpeg?itok=aeJUkZZt",
+    "dimensions": [
+      800,
+      480
+    ],
+    "sha256": "374a1e7c7bc79f3dab0255f6ca35ae86a30f7fe1eb9ed284fd72312958047cf2"
+  },
+  {
+    "file": "hostel-courtyard.webp",
+    "url": "https://files.yappe.in/place/full/iiit-bhagalpur-new-boys-hostel-10028425.webp",
+    "dimensions": [
+      1080,
+      1440
+    ],
+    "sha256": "9cad36e6e2a4b700b9d59c62967661d5bb7ba243db107c2a34dafcc82d6b4b57"
+  },
+  {
+    "file": "hostel-entry.jpg",
+    "url": "https://pbs.twimg.com/media/GWT4dDXbQAIbt5v.jpg",
+    "dimensions": [
+      1080,
+      608
+    ],
+    "sha256": "0a80f62778a548197fe12c4a58bb0e033f45464a7642c2d7447001d0ac710355"
+  },
+  {
+    "file": "hostel-visit.jpg",
+    "url": "https://iiitbh.ac.in/sites/default/files/styles/slider/public/2023-11/BoG%20Chairman%20Visit%20to%20Hostel.jpg?itok=d1SNHb73",
+    "dimensions": [
+      800,
+      480
+    ],
+    "sha256": "d778d5757dba6e17ad7fce23880b33ea246ff198d0669063afff0d6f7f9d3c49"
+  },
+  {
+    "file": "glass.png",
+    "source": "User-supplied photograph",
+    "dimensions": [
+      441,
+      337
+    ],
+    "sha256": "5ed1aef584673381647408227a4c05d25c8774dfc375e1a438ecd6b9368b4ab1"
+  }
+]

@@ -161,12 +161,16 @@ def evaluate(folder,out):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('action',choices=['demo','train','render'])
+    parser.add_argument('action',choices=['demo','train','render','campus'])
     parser.add_argument('--scene',type=Path)
     parser.add_argument('--out',type=Path,default=Path('tv-result'))
     parser.add_argument('--size',type=int,default=80)
     parser.add_argument('--steps',type=int,default=1200)
     args=parser.parse_args()
+    if args.action=='campus':
+        from campus_render import main as render_campus
+        render_campus()
+        return
     if not 16<=args.size<=160 or args.steps<1:
         parser.error('Use size 16..160 and positive steps')
     folder=args.scene
