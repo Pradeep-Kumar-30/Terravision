@@ -20,33 +20,6 @@
 
 TerraVision provides a simplified end-to-end workflow for processing images or video, training neural scene representations, visualizing them in the browser, evaluating results, rendering camera paths, and exporting geometry.
 
-## How NeRF Works
-
-The diagram below illustrates the general NeRF workflow: input images and camera poses are used to learn a 3D scene representation, which can then synthesize views from new camera positions.
-
-<p align="center">
-  <img src="docs/_static/imgs/nerf-workflow.png" alt="NeRF workflow from input camera images to a learned 3D scene and synthesized novel views" width="760">
-</p>
-
-## Project origin
-
-TerraVision is a personal adaptation of [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio), distributed under the [Apache 2.0 license](LICENSE). Changes include package and CLI naming, branding and Colab examples.
-
-## Highlights
-
-- **NeRF and 3D Gaussian Splatting** - Train Nerfacto, vanilla NeRF, Instant-NGP, TensoRF, Splatfacto, and other included methods.
-- **Custom data support** - Process images, video, 360-degree captures, Polycam, KIRI Engine, Record3D, Metashape, RealityCapture, ODM, and more.
-- **Interactive web viewer** - Inspect, navigate, and export trained scenes while training or from a saved configuration.
-- **Production-friendly exports** - Generate camera-path videos, point clouds, meshes, and Gaussian-splat `.ply` files.
-- **Modular architecture** - Extend dataparsers, data managers, fields, renderers, models, pipelines, and optimization components.
-- **Developer tooling** - Includes configuration, logging, profiling, benchmarking, evaluation, CLI completion, and Docker support.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/developer_guides/pipelines/imgs/pipeline_overview-dark.png">
-    <img alt="TerraVision pipeline architecture" src="docs/developer_guides/pipelines/imgs/pipeline_overview-light.png" width="760">
-  </picture>
-</p>
 
 ## Supported Workflows
 
