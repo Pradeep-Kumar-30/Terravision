@@ -1,10 +1,40 @@
-# TerraVision | CPU reconstruction
+<h1 align="center">TerraVision</h1>
+
+<p align="center">CPU-based 3D reconstruction and photo-textured architecture with NumPy and Pillow.</p>
+
+<p align="center">
+  <a href="#quick-start"><img src="media/guide.svg" height="38" alt="Quick start"></a>
+  <a href="#campus-viewer"><img src="media/viewer.svg" height="38" alt="Viewer"></a>
+  <a href="TerraVision.ipynb"><img src="media/colab.svg" height="38" alt="Colab notebook"></a>
+</p>
+
+<p align="center">
+  <a href="media/campus-tour.mp4"><img src="media/campus-tour.gif" width="100%" alt="IIIT Bhagalpur campus facades rendered on the left. The right panel tracks each virtual camera along its orange path."></a>
+</p>
+
+<p align="center"><strong>IIIT Bhagalpur</strong> · Five facade studies · <a href="media/campus-tour.mp4">Watch the MP4</a></p>
+
+## Campus viewer
+
+The left panel shows the rendered camera view. On the right, the green camera moves along the orange path. The tour visits the academic block, glass building, hostel entrance, boys’ hostel and tower in sequence.
+
+These models use hand-marked corners and estimated depths from photographs. Each facade has its own coordinate system. The sweep illustrates camera motion, and the distances between buildings are unknown. See the [photo sources](campus/sources.json) and [model notes](campus/README.md).
+
+Open [campus/viewer.html](campus/viewer.html) locally in a browser and drag to rotate. To regenerate the models, viewer and split-screen preview, install the [Python dependencies](requirements.txt) and run the following from the repository root. The last command also needs FFmpeg on your PATH.
+
+```bash
+python vision.py campus
+python campus_viewer.py
+python build_preview.py
+```
+
+## Voxel reconstruction
 
 ![Held-out camera sweep](result/preview.gif)
 
-TerraVision reconstructs a coloured voxel grid from calibrated photographs. The standalone implementation uses NumPy for array operations and Pillow for image I/O. No neural framework, external model, GPU, or internet connection is required after installation.
+TerraVision also learns voxel colours and opacity from calibrated images. This separate demo runs offline after installation and needs no GPU.
 
-## Run from this directory
+## Quick start
 
     python -m pip install -r requirements.txt
     python vision.py demo --size 104 --steps 1800
@@ -16,7 +46,7 @@ Outputs in tv-result include model.npz, a coloured surface point cloud (surface.
 
     python vision.py render --scene result/sample --out result
 
-## Use a calibrated dataset
+### Use a calibrated dataset
 
     python vision.py train --scene photos --out my-model --size 80 --steps 1200
     python vision.py render --scene photos --out my-model
